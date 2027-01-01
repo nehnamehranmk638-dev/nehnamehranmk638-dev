@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="100%" src="./banner.svg" alt="Hey, I'm Nehna! Full-stack developer. A cat watches a moonlit city under cherry blossoms.">
-<img width="100%" src="./art/desk.svg" alt="Building multilingual AI, turning textbooks into lessons and coding in Python and React.">
+<img width="100%" src="./art/desk.svg" alt="Building web apps, exploring AI and coding in Python and JavaScript.">
 
 [About me](#-about-me) &nbsp; ✦ &nbsp; [Tech stack](#-tech-stack) &nbsp; ✦ &nbsp; [Projects](#-projects) &nbsp; ✦ &nbsp; [GitHub activity](#-github-activity)
 
@@ -9,24 +9,20 @@
 
 ## 🌸 About me
 
-Hi, I’m **Nehna Mehran**. I build full-stack apps for people who switch languages mid-sentence, learn better by listening, or just want a straight answer from a very long document.
+Hi, I’m **Nehna Mehran**. I’m a full-stack developer who likes working on both sides of a web app. Some days that means designing an interface in React. Other days it means tracing a request from an API all the way to the database.
 
-Try asking *“IIIT Kottayam-il ethra girls hostels und?”* It mixes Malayalam and English in a single line. That’s how people actually type, and it’s the kind of question I built **[CampusAI](https://github.com/nehnamehranmk638-dev/Multilingual_chatbot)** to understand.
-
-These days I’m working on **[DotLink](https://github.com/nehnamehranmk638-dev/DotLink)**. I’m exploring when to offer a hint, when to explain the answer, and when to give a student another try.
+I’m also curious about **AI** and how it fits into everyday software. I like learning by building small experiments, seeing where they break, and figuring out why.
 
 ```python
 nehna = {
-    "building": "DotLink",
-    "stack": [
-        "Python", "React",
-        "FastAPI", "Django"
+    "languages": [
+        "Python", "JavaScript"
     ],
-    "ask_me_about": [
-        "Multilingual search",
-        "Voice interfaces",
-        "AI for education"
-    ]
+    "interests": [
+        "Web development",
+        "AI", "UI design"
+    ],
+    "learning_by": "building"
 }
 ```
 
@@ -121,9 +117,7 @@ Discover films, simulate a ticket booking and share reviews.
 
 ### 💌 Let’s connect
 
-Working on multilingual search or learning apps? I’d love to hear what you’re building.
-
-[GitHub](https://github.com/nehnamehranmk638-dev) &nbsp; ✦ &nbsp; [CampusAI issues](https://github.com/nehnamehranmk638-dev/Multilingual_chatbot/issues) &nbsp; ✦ &nbsp; [DotLink feedback](https://github.com/nehnamehranmk638-dev/DotLink/issues)
+Have an idea for a collaboration or a question about my code? Feel free to open an issue in the relevant [repository](https://github.com/nehnamehranmk638-dev?tab=repositories).
 
 <img width="100%" src="./art/strip.svg" alt="Thanks for stopping by!">
 
