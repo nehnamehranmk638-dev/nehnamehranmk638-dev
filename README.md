@@ -11,17 +11,22 @@
 
 Hi, I’m **Nehna Mehran**. I build full-stack apps for people who switch languages mid-sentence, learn better by listening, or just want a straight answer from a very long document.
 
-One of my favorite test questions is *“IIIT Kottayam-il ethra girls hostels und?”* It mixes Malayalam and English in a single line. That’s how people actually type, and it’s the kind of question I built **[CampusAI](https://github.com/nehnamehranmk638-dev/Multilingual_chatbot)** to understand.
+Try asking *“IIIT Kottayam-il ethra girls hostels und?”* It mixes Malayalam and English in a single line. That’s how people actually type, and it’s the kind of question I built **[CampusAI](https://github.com/nehnamehranmk638-dev/Multilingual_chatbot)** to understand.
 
-These days I’m working on **[DotLink](https://github.com/nehnamehranmk638-dev/DotLink)**. The part I find most interesting is deciding when a student needs a hint, a second try, or a different explanation.
+These days I’m working on **[DotLink](https://github.com/nehnamehranmk638-dev/DotLink)**. I’m exploring when to offer a hint, when to explain the answer, and when to give a student another try.
 
 ```python
 nehna = {
     "building": "DotLink",
-    "interests": ["multilingual AI", "voice interfaces", "learning tools"],
-    "frontend": "React",
-    "backend": ["Python", "FastAPI", "Django"],
-    "ask_me_about": "How do you search English documents with a question in Manglish?"
+    "stack": [
+        "Python", "React",
+        "FastAPI", "Django"
+    ],
+    "ask_me_about": [
+        "Multilingual search",
+        "Voice interfaces",
+        "AI for education"
+    ]
 }
 ```
 
@@ -33,11 +38,11 @@ nehna = {
 
 <img src="https://skillicons.dev/icons?i=py,js,html,css,react,vite,django,fastapi&amp;theme=dark" width="440" alt="Python, JavaScript, HTML, CSS, React, Vite, Django, FastAPI">
 
+<br>
+
 **Databases & tools**
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,supabase,git,github,vscode&amp;theme=dark" width="440" alt="PostgreSQL, MongoDB, MySQL, SQLite, Supabase, Git, GitHub, VS Code">
-
-<br><br>
 
 <img src="https://img.shields.io/badge/Retrieval--augmented%20generation-E9A4C8?style=flat-square&amp;labelColor=E9A4C8" alt="Retrieval augmented generation"> <img src="https://img.shields.io/badge/AI%20agents-C7AEFF?style=flat-square" alt="AI agents"> <img src="https://img.shields.io/badge/Speech%20synthesis-FFCD9F?style=flat-square" alt="Speech synthesis">
 
@@ -53,7 +58,7 @@ nehna = {
 
 ### [CampusAI](https://github.com/nehnamehranmk638-dev/Multilingual_chatbot)
 
-Ask about IIIT Kottayam in six languages, including Malayalam typed in English letters. CampusAI searches campus documents and can read the answer aloud.
+A voice assistant for IIIT Kottayam that answers campus questions in six languages.
 
 <sub><b>Django • React • MongoDB</b></sub>
 
@@ -65,7 +70,7 @@ Ask about IIIT Kottayam in six languages, including Malayalam typed in English l
 
 ### [DotLink](https://github.com/nehnamehranmk638-dev/DotLink)
 
-Turn an NCERT chapter into a narrated lesson, revision notes and two quizzes. AI prepares the material ahead of time so students can learn without waiting for a model.
+Narrated NCERT lessons and quizzes that run without live AI calls.
 
 <sub><b>FastAPI • React • PostgreSQL</b></sub>
 
@@ -79,7 +84,7 @@ Turn an NCERT chapter into a narrated lesson, revision notes and two quizzes. AI
 
 ### [SkillSync](https://github.com/nehnamehranmk638-dev/SkillSync)
 
-Find a project partner with complementary skills. A designer looking for a Python developer can match with someone who needs help designing their app.
+Find teammates with complementary skills and shared project interests.
 
 <sub><b>Python • JavaScript • CSS</b></sub>
 
@@ -91,7 +96,7 @@ Find a project partner with complementary skills. A designer looking for a Pytho
 
 ### [CineScape](https://github.com/nehnamehranmk638-dev/cinescape)
 
-Browse movies, book tickets through a simulated checkout and write reviews. An admin dashboard brings films, users and bookings together.
+Discover films, simulate a ticket booking and share reviews.
 
 <sub><b>Streamlit • Python • MySQL</b></sub>
 
