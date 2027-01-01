@@ -13,6 +13,8 @@ URL = "https://github.com/users/nehnamehranmk638-dev/contributions"
 OUTPUT = Path(__file__).resolve().parents[1] / "art" / "calendar.svg"
 README = OUTPUT.parents[1] / "README.md"
 PROFILE_TIME = timezone(timedelta(hours=5, minutes=30), "IST")
+# GitHub's relative raw-file redirect drops query parameters.
+CARD_URL = "https://raw.githubusercontent.com/nehnamehranmk638-dev/nehnamehranmk638-dev/main/art/calendar.svg"
 
 
 class Calendar(HTMLParser):
@@ -138,8 +140,8 @@ def publish(svg):
     version = sha256(data).hexdigest()[:16]
     source = README.read_text(encoding="utf-8")
     updated, count = re.subn(
-        r'src="\./art/calendar\.svg(?:\?v=[0-9a-f]+)?"',
-        f'src="./art/calendar.svg?v={version}"', source)
+        re.escape(f'src="{CARD_URL}') + r'\?v=[0-9a-f]+"',
+        f'src="{CARD_URL}?v={version}"', source)
     if count != 1:
         raise ValueError("Expected one profile calendar image")
     OUTPUT.write_bytes(data)

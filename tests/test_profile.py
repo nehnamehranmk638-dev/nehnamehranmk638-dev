@@ -27,7 +27,9 @@ class ProfileTest(unittest.TestCase):
     def test_calendar_version(self):
         card = (ROOT / "art/calendar.svg").read_bytes()
         version = sha256(card).hexdigest()[:16]
-        self.assertEqual(README.count(f'src="./art/calendar.svg?v={version}"'), 1)
+        url = "https://raw.githubusercontent.com/nehnamehranmk638-dev/nehnamehranmk638-dev/main/art/calendar.svg"
+        self.assertEqual(README.count(f'src="{url}?v={version}"'), 1)
+        self.assertEqual(ET.fromstring(card).tag, "{http://www.w3.org/2000/svg}svg")
 
     def test_local_art(self):
         images = Images()
