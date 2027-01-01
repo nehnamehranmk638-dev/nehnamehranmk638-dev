@@ -12,6 +12,20 @@ import activity
 
 
 class CalendarTest(unittest.TestCase):
+    def test_day_boundary(self):
+        friday = date(2027, 1, 1)
+        saturday = friday + timedelta(days=1)
+        sunday = saturday + timedelta(days=1)
+        with patch.object(activity, "fetch_calendar") as fetch:
+            fetch.return_value.days = {saturday: 3, sunday: 4}
+            values = [1] * 370
+            self.assertEqual(activity.align_profile_day(values, friday, friday), (values, friday))
+            fetch.assert_not_called()
+            values, day = activity.align_profile_day(values, friday, saturday)
+            self.assertEqual((len(values), values[-1], day), (371, 3, saturday))
+            values, day = activity.align_profile_day(values, saturday, sunday)
+            self.assertEqual((len(values), values[-2:], day), (365, [3, 4], sunday))
+
     def test_recent_counts(self):
         end = date(2027, 1, 1)
         days = [{"date": str(end - timedelta(days=i)), "contributionCount": i}

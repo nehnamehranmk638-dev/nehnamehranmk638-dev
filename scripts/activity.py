@@ -1,5 +1,5 @@
 """Render the profile calendar, optionally refreshing recent days via GitHub Actions."""
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 URL = "https://github.com/users/nehnamehranmk638-dev/contributions"
 OUTPUT = Path(__file__).resolve().parents[1] / "art" / "calendar.svg"
 README = OUTPUT.parents[1] / "README.md"
+PROFILE_TIME = timezone(timedelta(hours=5, minutes=30), "IST")
 
 
 class Calendar(HTMLParser):
@@ -145,17 +146,39 @@ def publish(svg):
     README.write_bytes(updated.encode("utf-8"))
 
 
-if __name__ == "__main__":
+def fetch_calendar(params=""):
     calendar = Calendar()
-    request = Request(f"{URL}?v={int(time())}",
+    request = Request(f"{URL}?{params}v={int(time())}",
                       headers={"Accept-Language": "en", "Cache-Control": "no-cache"})
     with urlopen(request, timeout=30) as response:
         calendar.feed(response.read().decode("utf-8"))
-    values, today = calendar.validated()
+    return calendar
+
+
+def align_profile_day(values, today, local_day):
+    if today == local_day:
+        return values, today
+    if local_day != today + timedelta(days=1):
+        raise ValueError("Unexpected GitHub calendar date")
+    # Until midnight UTC, GitHub exposes today's IST count in its year view.
+    year = local_day.year
+    annual = fetch_calendar(f"from={year}-01-01&to={year}-12-31&")
+    annual.validated()
+    values = values + [annual.days[local_day]]
+    # GitHub shows 53 columns starting Sunday. Drop a week on rollover.
+    if len(values) > 371:
+        values = values[7:]
+    return values, local_day
+
+
+if __name__ == "__main__":
+    values, today = fetch_calendar().validated()
     if token := os.getenv("GH_TOKEN"):
         try:
             values[-30:] = recent_counts(today, token)
             print(f"Updated recent days via GitHub API. Rolling total: {sum(values)}")
         except (OSError, ValueError, KeyError, TypeError) as error:
             print(f"::warning::Using the public calendar ({type(error).__name__})")
+    values, today = align_profile_day(values, today, datetime.now(PROFILE_TIME).date())
+    print(f"Profile through {today}: {sum(values)} contributions")
     publish(render(values, today))
