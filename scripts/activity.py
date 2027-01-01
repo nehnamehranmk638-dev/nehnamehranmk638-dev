@@ -1,7 +1,9 @@
-"""Render the public GitHub profile calendar. No credentials required."""
+"""Render the profile calendar, optionally refreshing recent days via GitHub Actions."""
 from datetime import date, timedelta
 from hashlib import sha256
 from html.parser import HTMLParser
+import json
+import os
 from pathlib import Path
 import re
 from time import time
@@ -97,6 +99,38 @@ def render(values, today):
     return "\n".join(svg + ["</g></svg>", ""])
 
 
+def recent_counts(today, token):
+    # The logged-out HTML calendar can lag behind the profile. Query only daily
+    # counts, using the dates of the same 30 bars shown in the README.
+    start = today - timedelta(days=29)
+    query = """
+      query($from: DateTime!, $to: DateTime!) {
+        user(login: "nehnamehranmk638-dev") {
+          contributionsCollection(from: $from, to: $to) {
+            contributionCalendar {
+              weeks { contributionDays { date contributionCount } }
+            }
+          }
+        }
+      }
+    """
+    variables = {"from": f"{start}T00:00:00Z", "to": f"{today}T23:59:59Z"}
+    request = Request("https://api.github.com/graphql",
+                      data=json.dumps({"query": query, "variables": variables}).encode(),
+                      headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+    with urlopen(request, timeout=20) as response:
+        result = json.load(response)
+    if result.get("errors"):
+        raise ValueError("GitHub calendar query failed")
+    weeks = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    days = {date.fromisoformat(day["date"]): day["contributionCount"]
+            for week in weeks for day in week["contributionDays"]}
+    counts = [days[start + timedelta(days=i)] for i in range(30)]
+    if any(type(n) is not int or n < 0 for n in counts):
+        raise ValueError("Invalid daily count")
+    return counts
+
+
 def publish(svg):
     # Change the URL only when the card changes, so old browser caches expire.
     data = svg.encode("utf-8")
@@ -118,4 +152,10 @@ if __name__ == "__main__":
     with urlopen(request, timeout=30) as response:
         calendar.feed(response.read().decode("utf-8"))
     values, today = calendar.validated()
+    if token := os.getenv("GH_TOKEN"):
+        try:
+            values[-30:] = recent_counts(today, token)
+            print(f"Updated recent days via GitHub API. Rolling total: {sum(values)}")
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            print(f"::warning::Using the public calendar ({type(error).__name__})")
     publish(render(values, today))

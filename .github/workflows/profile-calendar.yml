@@ -36,9 +36,11 @@ jobs:
         with:
           ref: main
       - name: Render and verify the public calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/activity.py
-          python3 tests/test_profile.py
+          python3 -m unittest discover -s tests
       - name: Publish the image and its matching README URL together
         run: |
           git add art/calendar.svg README.md
