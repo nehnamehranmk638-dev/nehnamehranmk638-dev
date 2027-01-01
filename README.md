@@ -1,7 +1,7 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Hey, I'm Nehna! Software Development Enthusiast. A cat watches a moonlit city under cherry blossoms.">
-<img width="100%" src="./art/desk.svg" alt="From curiosity to creation. Turning ideas into reality. Learning. Building. Exploring.">
+<img width="100%" src="./banner.svg?v=d5f4d4a" alt="Hey, I'm Nehna! Software Development Enthusiast. A cat watches a moonlit city under cherry blossoms.">
+<img width="100%" src="./art/desk.svg?v=d5f4d4a" alt="From curiosity to creation. Turning ideas into reality. Learning. Building. Exploring.">
 
 [About me](#-about-me) &nbsp; ✦ &nbsp; [Tech stack](#-tech-stack) &nbsp; ✦ &nbsp; [Projects](#-projects) &nbsp; ✦ &nbsp; [GitHub activity](#-github-activity)
 
@@ -97,9 +97,13 @@ Discover films, simulate a ticket booking and share reviews.
 
 <div align="center">
 
-<img width="510" src="https://github-readme-streak-stats.herokuapp.com/?user=nehnamehranmk638-dev&amp;theme=radical&amp;hide_border=true&amp;background=211935&amp;ring=F2A1C7&amp;fire=FFCD9F&amp;currStreakLabel=F2A1C7&amp;sideLabels=CAB1FF&amp;dates=D1B9E0&amp;stroke=654D80" alt="Nehna's contributions, current streak and longest streak">
+**Public contributions · All time**
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nehnamehranmk638-dev&amp;bg_color=211935&amp;color=D2BBFF&amp;line=ED95C4&amp;point=FFDAA5&amp;area_color=BD70AB&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=12" alt="Recent contribution activity">
+<img width="510" src="https://github-readme-streak-stats.herokuapp.com/?user=nehnamehranmk638-dev&amp;theme=radical&amp;hide_border=true&amp;background=211935&amp;ring=F2A1C7&amp;fire=FFCD9F&amp;currStreakLabel=F2A1C7&amp;sideLabels=CAB1FF&amp;dates=D1B9E0&amp;stroke=654D80&amp;mode=daily&amp;v=profile2" alt="Public contributions since joining GitHub, current daily streak and longest daily streak">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nehnamehranmk638-dev&amp;bg_color=211935&amp;color=D2BBFF&amp;line=ED95C4&amp;point=FFDAA5&amp;area_color=BD70AB&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=12&amp;days=30" alt="Public contributions over the last 30 days">
+
+<sub>Last 30 days &nbsp; ✦ &nbsp; [View GitHub’s contribution calendar](https://github.com/nehnamehranmk638-dev#js-contribution-activity-description)</sub>
 
 ### 💌 Let’s Connect
 

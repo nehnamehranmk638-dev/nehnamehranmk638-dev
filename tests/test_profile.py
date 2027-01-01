@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 import unittest
+from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 
@@ -33,7 +34,7 @@ class ProfileTest(unittest.TestCase):
                 self.assertIn("alt", image)  # Decorative icons may use empty alt.
                 if src.startswith("https://"):
                     continue
-                path = ROOT / src
+                path = ROOT / urlsplit(src).path
                 self.assertTrue(path.is_file(), f"Missing image: {src}")
                 if path.suffix == ".svg":
                     svg = ET.parse(path).getroot()
