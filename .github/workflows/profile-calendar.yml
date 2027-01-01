@@ -1,11 +1,19 @@
 name: Refresh public contribution calendar
 on:
   workflow_dispatch:
+  # Contributions in other repositories have no account-wide Actions trigger.
+  # Check the profile every five minutes, away from the top of the hour.
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '3-58/5 * * * *'
   push:
     branches: [main]
     paths-ignore: ['art/calendar.svg']
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+  pull_request_review:
+    types: [submitted]
 permissions:
   contents: write
 concurrency:
@@ -13,11 +21,20 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
-    if: github.repository == 'nehnamehranmk638-dev/nehnamehranmk638-dev' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'nehnamehranmk638-dev/nehnamehranmk638-dev' &&
+      (
+        (github.ref == 'refs/heads/main' && github.event_name != 'issues') ||
+        (github.actor == github.repository_owner &&
+         (github.event_name == 'issues' || github.event.pull_request.head.repo.full_name == github.repository))
+      )
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
+        # Always render using the trusted profile code, including on PR events.
+        with:
+          ref: main
       - name: Render and verify the public calendar
         run: |
           python3 scripts/activity.py
