@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="title desc">
+<title id="title">Nehna Mehran · Full-stack developer</title>
+<desc id="desc">Multilingual AI and learning tools. Fine mint and violet lines fold into an audio waveform.</desc>
+<defs>
+<linearGradient id="night" x2="100%" y2="60%"><stop stop-color="#0c1224"/><stop offset=".64" stop-color="#141633"/><stop offset="1" stop-color="#111124"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#6254ed" stop-opacity=".32"/><stop offset="1" stop-color="#342692" stop-opacity="0"/></radialGradient>
+<linearGradient id="wave" x1="680" x2="1320" gradientUnits="userSpaceOnUse"><stop stop-color="#868cf4" stop-opacity="0"/><stop offset=".16" stop-color="#9080ff"/><stop offset=".38" stop-color="#bd95ff"/><stop offset=".60" stop-color="#85bdff"/><stop offset=".78" stop-color="#70ffe0"/><stop offset="1" stop-color="#70ffe0" stop-opacity=".23"/></linearGradient>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.25" fill="#adaaf1" opacity=".26"/></pattern>
+<clipPath id="edge"><rect width="1280" height="360" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1280" height="360" fill="url(#night)"/>
+<ellipse cx="987" cy="159" rx="405" ry="320" fill="url(#glow)"/>
+<rect x="660" width="620" height="360" fill="url(#dots)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.55">
+<path d="M638 180 C766 160 780 355 868 258 S988 -96 1068 148 S1270 98 1360 154"/>
+<path d="M638 181 C766 162 780 347 869 255 S989 -83 1071 149 S1270 98 1360 154"/>
+<path d="M638 182 C766 164 780 340 871 252 S991 -70 1073 150 S1270 98 1360 155"/>
+<path d="M638 183 C766 166 780 332 872 248 S992 -57 1076 151 S1270 98 1360 155"/>
+<path d="M638 184 C766 168 780 325 874 245 S994 -45 1078 152 S1270 99 1360 155"/>
+<path d="M638 185 C766 170 780 317 875 242 S995 -32 1081 153 S1270 99 1360 156"/>
+<path d="M638 186 C766 172 780 310 877 239 S997 -19 1084 155 S1270 99 1360 156"/>
+<path d="M638 187 C766 174 780 302 878 236 S998 -6 1086 156 S1270 99 1360 157"/>
+<path d="M638 188 C766 176 780 295 880 233 S1000 7 1089 157 S1270 99 1360 157"/>
+<path d="M638 189 C766 178 780 287 881 229 S1001 20 1091 158 S1270 99 1360 157"/>
+<path d="M638 190 C766 180 780 279 883 226 S1002 32 1094 159 S1270 99 1360 158"/>
+<path d="M638 191 C766 183 780 272 884 223 S1004 45 1097 160 S1270 100 1360 158"/>
+<path d="M638 192 C766 185 780 264 886 220 S1005 58 1099 161 S1270 100 1360 158"/>
+<path d="M638 193 C766 187 780 257 887 217 S1007 71 1102 162 S1270 100 1360 159"/>
+<path d="M638 194 C766 189 780 249 889 213 S1008 84 1104 163 S1270 100 1360 159"/>
+<path d="M638 195 C766 191 780 242 890 210 S1010 97 1107 164 S1270 100 1360 160"/>
+<path d="M638 196 C766 193 780 234 892 207 S1011 109 1110 165 S1270 100 1360 160"/>
+<path d="M638 197 C766 195 780 227 893 204 S1013 122 1112 167 S1270 100 1360 160"/>
+<path d="M638 198 C766 197 780 219 895 201 S1014 135 1115 168 S1270 101 1360 161"/>
+<path d="M638 199 C766 199 780 211 896 197 S1015 148 1117 169 S1270 101 1360 161"/>
+<path d="M638 200 C766 201 780 204 898 194 S1017 161 1120 170 S1270 101 1360 161"/>
+<path d="M638 201 C766 203 780 196 899 191 S1018 174 1123 171 S1270 101 1360 162"/>
+<path d="M638 201 C766 205 780 189 901 188 S1020 186 1125 172 S1270 101 1360 162"/>
+<path d="M638 202 C766 207 780 181 902 185 S1021 199 1128 173 S1270 101 1360 163"/>
+<path d="M638 203 C766 209 780 174 904 182 S1023 212 1131 174 S1270 101 1360 163"/>
+<path d="M638 204 C766 211 780 166 905 178 S1024 225 1133 175 S1270 101 1360 163"/>
+<path d="M638 205 C766 213 780 158 907 175 S1025 238 1136 176 S1270 102 1360 164"/>
+<path d="M638 206 C766 215 780 151 908 172 S1027 251 1138 178 S1270 102 1360 164"/>
+<path d="M638 207 C766 217 780 143 910 169 S1028 263 1141 179 S1270 102 1360 164"/>
+<path d="M638 208 C766 219 780 136 911 166 S1030 276 1144 180 S1270 102 1360 165"/>
+<path d="M638 209 C766 221 780 128 913 162 S1031 289 1146 181 S1270 102 1360 165"/>
+<path d="M638 210 C766 223 780 121 914 159 S1033 302 1149 182 S1270 102 1360 166"/>
+<path d="M638 211 C766 225 780 113 916 156 S1034 315 1151 183 S1270 102 1360 166"/>
+<path d="M638 212 C766 228 780 106 917 153 S1036 328 1154 184 S1270 103 1360 166"/>
+<path d="M638 213 C766 230 780 98 919 150 S1037 340 1157 185 S1270 103 1360 167"/>
+<path d="M638 214 C766 232 780 90 920 146 S1038 353 1159 186 S1270 103 1360 167"/>
+<path d="M638 215 C766 234 780 83 922 143 S1040 366 1162 187 S1270 103 1360 167"/>
+<path d="M638 216 C766 236 780 75 923 140 S1041 379 1164 188 S1270 103 1360 168"/>
+<path d="M638 217 C766 238 780 68 925 137 S1043 392 1167 190 S1270 103 1360 168"/>
+<path d="M638 218 C766 240 780 60 926 134 S1044 405 1170 191 S1270 103 1360 169"/>
+<path d="M638 219 C766 242 780 53 928 131 S1046 417 1172 192 S1270 104 1360 169"/>
+<path d="M638 220 C766 244 780 45 929 127 S1047 430 1175 193 S1270 104 1360 169"/>
+<path d="M638 221 C766 246 780 38 931 124 S1049 443 1177 194 S1270 104 1360 170"/>
+<path d="M638 222 C766 248 780 30 932 121 S1050 456 1180 195 S1270 104 1360 170"/>
+</g>
+<path fill="#d7fff4" transform="translate(780 82) scale(0.9)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(1096 273) scale(1.2)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(1203 70) scale(0.6)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(882 304) scale(0.6)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(1185 234) scale(0.4)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(707 235) scale(0.4)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(1012 49) scale(0.4)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path fill="#d7fff4" transform="translate(1130 96) scale(0.4)" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12Z"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M76 84.5v7"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M83 79.5v17"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M90 71.5v33"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M97 77v22"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M104 82.5v11"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M111 76.5v23"/>
+<path stroke="#84f6db" stroke-width="4" stroke-linecap="round" d="M118 84.5v7"/>
+<text x="143" y="96" font-family="Consolas,monospace" font-weight="bold" letter-spacing="3" font-size="24" fill="#84f6db">FULL-STACK DEVELOPER</text>
+<text x="70" y="211" font-family="Georgia,serif" font-size="83" letter-spacing="-2.5" fill="#faf8ff">Nehna <tspan dx="6" font-style="italic">Mehran</tspan><tspan fill="#84f6db">.</tspan></text>
+<text x="76" y="278" font-family="Segoe UI,Arial,sans-serif" font-size="32" fill="#d2d4f1">Multilingual AI <tspan fill="#9188ff"> / </tspan> Learning tools</text>
+</g>
+</svg>
