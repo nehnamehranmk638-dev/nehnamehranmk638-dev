@@ -66,25 +66,25 @@
 </g>
 </g>
 <path fill="#71539a" d="M316 42h35v2h-35Z" />
-<g class="line first" opacity="1" transform="translate(134.0 16)"
-   style="--length:112px;--chars:20;animation:change 15s linear -15s infinite">
-  <defs><clipPath id="a0"><rect width="112" height="25"/></clipPath></defs>
-  <text clip-path="url(#a0)" y="16" font-size="10" textLength="112" lengthAdjust="spacingAndGlyphs"
-        font-family="Consolas,monospace" font-weight="bold" fill="#b675d3">Building for the web</text>
-  <path class="cursor" fill="#e974a4" d="M114.0 7h1v11h-1Z"/>
+<g class="line first" opacity="1" transform="translate(114.4 16)"
+   style="--length:151.2px;--chars:27;animation:change 15s linear -15s infinite">
+  <defs><clipPath id="a0"><rect width="151.2" height="25"/></clipPath></defs>
+  <text clip-path="url(#a0)" y="16" font-size="10" textLength="151.2" lengthAdjust="spacingAndGlyphs"
+        font-family="Consolas,monospace" font-weight="bold" fill="#b675d3">From curiosity to creation.</text>
+  <path class="cursor" fill="#e974a4" d="M153.2 7h1v11h-1Z"/>
 </g>
-<g class="line" opacity="0" transform="translate(156.4 16)"
-   style="--length:67.2px;--chars:12;animation:change 15s linear -10s infinite">
-  <defs><clipPath id="a1"><rect width="67.2" height="25"/></clipPath></defs>
-  <text clip-path="url(#a1)" y="16" font-size="10" textLength="67.2" lengthAdjust="spacingAndGlyphs"
-        font-family="Consolas,monospace" font-weight="bold" fill="#b675d3">Exploring AI</text>
-  <path class="cursor" fill="#e974a4" d="M69.2 7h1v11h-1Z"/>
+<g class="line" opacity="0" transform="translate(114.4 16)"
+   style="--length:151.2px;--chars:27;animation:change 15s linear -10s infinite">
+  <defs><clipPath id="a1"><rect width="151.2" height="25"/></clipPath></defs>
+  <text clip-path="url(#a1)" y="16" font-size="10" textLength="151.2" lengthAdjust="spacingAndGlyphs"
+        font-family="Consolas,monospace" font-weight="bold" fill="#b675d3">Turning ideas into reality.</text>
+  <path class="cursor" fill="#e974a4" d="M153.2 7h1v11h-1Z"/>
 </g>
-<g class="line" opacity="0" transform="translate(136.8 16)"
-   style="--length:106.4px;--chars:19;animation:change 15s linear -5s infinite">
-  <defs><clipPath id="a2"><rect width="106.4" height="25"/></clipPath></defs>
-  <text clip-path="url(#a2)" y="16" font-size="10" textLength="106.4" lengthAdjust="spacingAndGlyphs"
-        font-family="Consolas,monospace" font-weight="bold" fill="#b675d3">Python + JavaScript</text>
-  <path class="cursor" fill="#e974a4" d="M108.4 7h1v11h-1Z"/>
+<g class="line" opacity="0" transform="translate(106.0 16)"
+   style="--length:168px;--chars:30;animation:change 15s linear -5s infinite">
+  <defs><clipPath id="a2"><rect width="168" height="25"/></clipPath></defs>
+  <text clip-path="url(#a2)" y="16" font-size="10" textLength="168" lengthAdjust="spacingAndGlyphs"
+        font-family="Consolas,monospace" font-weight="bold" fill="#b675d3">Learning. Building. Exploring.</text>
+  <path class="cursor" fill="#e974a4" d="M170.0 7h1v11h-1Z"/>
 </g>
 </svg>

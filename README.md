@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="100%" src="./banner.svg" alt="Hey, I'm Nehna! Software Development Enthusiast. A cat watches a moonlit city under cherry blossoms.">
-<img width="100%" src="./art/desk.svg" alt="From curiosity to creation., Turning ideas into reality. and Learning. Building. Exploring.">
+<img width="100%" src="./art/desk.svg" alt="From curiosity to creation. Turning ideas into reality. Learning. Building. Exploring.">
 
 [About me](#-about-me) &nbsp; ✦ &nbsp; [Tech stack](#-tech-stack) &nbsp; ✦ &nbsp; [Projects](#-projects) &nbsp; ✦ &nbsp; [GitHub activity](#-github-activity)
 
@@ -101,9 +101,11 @@ Discover films, simulate a ticket booking and share reviews.
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nehnamehranmk638-dev&amp;bg_color=211935&amp;color=D2BBFF&amp;line=ED95C4&amp;point=FFDAA5&amp;area_color=BD70AB&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=12" alt="Recent contribution activity">
 
-### 💌 Let’s connect
+### 💌 Let’s Connect
 
-Have an idea for a collaboration or a question about my code? Feel free to open an issue in the relevant [repository](https://github.com/nehnamehranmk638-dev?tab=repositories).
+<a href="https://github.com/nehnamehranmk638-dev"><img src="https://img.shields.io/badge/GitHub-C9B3FF?style=for-the-badge&amp;logo=github&amp;logoColor=291D46" alt="GitHub"></a>&nbsp;
+<a href="https://www.linkedin.com/in/nehnamehran/"><img src="https://img.shields.io/badge/LinkedIn-ACD9FF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=291D46" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:nehnamehranmk17@gmail.com"><img src="https://img.shields.io/badge/Email-FFBBD5?style=for-the-badge&amp;logo=gmail&amp;logoColor=291D46" alt="Email Nehna"></a>
 
 <img width="100%" src="./art/strip.svg" alt="Thanks for stopping by!">
 
