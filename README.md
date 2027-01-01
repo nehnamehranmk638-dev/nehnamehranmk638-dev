@@ -9,7 +9,7 @@
 
 ## 🌸 About me
 
-Hi, I’m **Nehna Mehran**.I'm a curious soul with big dreams, a mind full of questions, and a constant urge to learn and explore. Still figuring life out, making mistakes, discovering new things and trying to become a better version of myself every day. A little ambitious, a little chaotic, and definitely a work in progress. ❤️
+Hi, I’m **Nehna Mehran**. I'm a curious soul with big dreams, a mind full of questions, and a constant urge to learn and explore. Still figuring life out, making mistakes, discovering new things and trying to become a better version of myself every day. A little ambitious, a little chaotic, and definitely a work in progress. ❤️
 ```python
 nehna = {
     "languages": [
