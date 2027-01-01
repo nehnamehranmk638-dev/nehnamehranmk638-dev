@@ -1,5 +1,6 @@
 """Offline checks for this profile. Run with python tests/test_profile.py."""
 
+from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -23,6 +24,11 @@ class Images(HTMLParser):
 
 
 class ProfileTest(unittest.TestCase):
+    def test_calendar_version(self):
+        card = (ROOT / "art/calendar.svg").read_bytes()
+        version = sha256(card).hexdigest()[:16]
+        self.assertEqual(README.count(f'src="./art/calendar.svg?v={version}"'), 1)
+
     def test_local_art(self):
         images = Images()
         images.feed(README)

@@ -97,7 +97,7 @@ Discover films, simulate a ticket booking and share reviews.
 
 <div align="center">
 
-<a href="https://github.com/nehnamehranmk638-dev#js-contribution-activity-description"><img width="100%" src="./art/calendar.svg" alt="Public contributions and daily streaks over GitHub’s last year, with a breakdown of the most recent 30 days"></a>
+<a href="https://github.com/nehnamehranmk638-dev#js-contribution-activity-description"><img width="100%" src="./art/calendar.svg?v=6ac1f848900462a9" alt="Public contributions and daily streaks over GitHub’s last year, with a breakdown of the most recent 30 days"></a>
 
 <sub><a href="https://github.com/nehnamehranmk638-dev#js-contribution-activity-description">View the live GitHub calendar</a></sub>
 

@@ -1,11 +1,15 @@
 """Render the public GitHub profile calendar. No credentials required."""
 from datetime import date, timedelta
+from hashlib import sha256
 from html.parser import HTMLParser
 from pathlib import Path
+import re
+from time import time
 from urllib.request import Request, urlopen
 
 URL = "https://github.com/users/nehnamehranmk638-dev/contributions"
 OUTPUT = Path(__file__).resolve().parents[1] / "art" / "calendar.svg"
+README = OUTPUT.parents[1] / "README.md"
 
 
 class Calendar(HTMLParser):
@@ -93,9 +97,25 @@ def render(values, today):
     return "\n".join(svg + ["</g></svg>", ""])
 
 
+def publish(svg):
+    # Change the URL only when the card changes, so old browser caches expire.
+    data = svg.encode("utf-8")
+    version = sha256(data).hexdigest()[:16]
+    source = README.read_text(encoding="utf-8")
+    updated, count = re.subn(
+        r'src="\./art/calendar\.svg(?:\?v=[0-9a-f]+)?"',
+        f'src="./art/calendar.svg?v={version}"', source)
+    if count != 1:
+        raise ValueError("Expected one profile calendar image")
+    OUTPUT.write_bytes(data)
+    README.write_bytes(updated.encode("utf-8"))
+
+
 if __name__ == "__main__":
     calendar = Calendar()
-    with urlopen(Request(URL, headers={"Accept-Language": "en", "Cache-Control": "no-cache"}), timeout=30) as response:
+    request = Request(f"{URL}?v={int(time())}",
+                      headers={"Accept-Language": "en", "Cache-Control": "no-cache"})
+    with urlopen(request, timeout=30) as response:
         calendar.feed(response.read().decode("utf-8"))
     values, today = calendar.validated()
-    OUTPUT.write_text(render(values, today), encoding="utf-8")
+    publish(render(values, today))

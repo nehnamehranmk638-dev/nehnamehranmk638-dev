@@ -39,9 +39,9 @@ jobs:
         run: |
           python3 scripts/activity.py
           python3 tests/test_profile.py
-      - name: Save changes to the activity image only
+      - name: Publish the image and its matching README URL together
         run: |
-          git add art/calendar.svg
+          git add art/calendar.svg README.md
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public contribution calendar'
           git push origin HEAD:main
