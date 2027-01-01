@@ -1,0 +1,101 @@
+"""Render the public GitHub profile calendar. No credentials required."""
+from datetime import date, timedelta
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+URL = "https://github.com/users/nehnamehranmk638-dev/contributions"
+OUTPUT = Path(__file__).resolve().parents[1] / "art" / "calendar.svg"
+
+
+class Calendar(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.dates = {}
+        self.days = {}
+        self.total = None
+        self.field = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "td" and "data-date" in attrs:
+            self.dates[attrs["id"]] = date.fromisoformat(attrs["data-date"])
+        if tag == "tool-tip" and attrs.get("for") in self.dates:
+            self.field = self.dates[attrs["for"]]
+        if attrs.get("id") == "js-contribution-activity-description":
+            self.field = "total"
+
+    def handle_data(self, data):
+        if self.field is None or not data.strip():
+            return
+        number = data.split()[0].replace(",", "")
+        value = 0 if number == "No" else int(number)
+        if self.field == "total":
+            self.total = value
+        else:
+            self.days[self.field] = value
+        self.field = None
+
+    def validated(self):
+        dates = sorted(self.days)
+        if not 365 <= len(dates) <= 371 or (dates[-1] - dates[0]).days + 1 != len(dates):
+            raise ValueError("Incomplete GitHub contribution calendar")
+        if len(dates) != len(self.dates) or self.total != sum(self.days.values()):
+            raise ValueError("Daily counts disagree with GitHub's total")
+        return [self.days[d] for d in dates], dates[-1]
+
+
+def streaks(values):
+    longest = run = 0
+    for n in values:
+        run = run + 1 if n else 0
+        longest = max(longest, run)
+    # Today is still in progress. An active streak may end yesterday.
+    current = 0
+    for n in reversed(values if values[-1] else values[:-1]):
+        if not n:
+            break
+        current += 1
+    return current, longest
+
+
+def render(values, today):
+    current, best = streaks(values)
+    recent = values[-30:]
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="840" height="314" viewBox="0 0 840 314" role="img">',
+           f'<title>{sum(values)} public contributions in the last year. Current streak {current} days. Longest streak {best} days.</title>',
+           '<rect width="840" height="314" rx="20" fill="#211935"/>',
+           '<path stroke="#504064" d="M280 22v81M560 22v81M26 124h788M26 260h788"/>',
+           '<g font-family="Segoe UI,Arial,sans-serif" fill="#eee6ff">']
+
+    def text(x, y, words, size=16, color="#e5d7ff", anchor="middle", weight=500):
+        svg.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" font-weight="{weight}" fill="{color}">{words}</text>')
+
+    for x, n, label, color in [(140, sum(values), "Contributions", "#f9a7ce"),
+                                (420, current, "Current streak", "#ffcf98"),
+                                (700, best, "Longest streak", "#c7adff")]:
+        text(x, 56, f"{n:,}", 40, color, weight=700)
+        text(x, 83, label, 19, weight=600)
+        text(x, 104, "Last year" if x == 140 else ("day" if n == 1 else "days"), 15, "#c7b5d9")
+    text(28, 154, "Last 30 days", 18, "#fff2fa", "start", 600)
+    text(812, 154, f"{sum(recent):,} contributions", 16, "#f9a7ce", "end")
+    for i, n in enumerate(recent):
+        x = 31 + 26 * i
+        height = round(70 * n / max(1, max(recent))) if n else 3
+        color = "#f9a7ce" if n else "#57436e"
+        d = today - timedelta(days=29-i)
+        svg.append(f'<rect x="{x}" y="{252-height}" width="18" height="{height}" rx="2" fill="{color}"><title>{d.isoformat()} · {n}</title></rect>')
+        if n:
+            text(x+9, 245-height, str(n), 14, "#ffdbb6")
+    text(28, 290, f"{today - timedelta(days=29):%b %d}", 15, anchor="start")
+    text(420, 290, "Public GitHub calendar", 15, "#c7b5d9")
+    text(812, 290, f"{today:%b %d, %Y}", 15, anchor="end")
+    return "\n".join(svg + ["</g></svg>", ""])
+
+
+if __name__ == "__main__":
+    calendar = Calendar()
+    with urlopen(Request(URL, headers={"Accept-Language": "en", "Cache-Control": "no-cache"}), timeout=30) as response:
+        calendar.feed(response.read().decode("utf-8"))
+    values, today = calendar.validated()
+    OUTPUT.write_text(render(values, today), encoding="utf-8")
