@@ -1,7 +1,7 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Hey, I'm Nehna! Full-stack developer. A cat watches a moonlit city under cherry blossoms.">
-<img width="100%" src="./art/desk.svg" alt="Building web apps, exploring AI and coding in Python and JavaScript.">
+<img width="100%" src="./banner.svg" alt="Hey, I'm Nehna! Software Development Enthusiast. A cat watches a moonlit city under cherry blossoms.">
+<img width="100%" src="./art/desk.svg" alt="From curiosity to creation., Turning ideas into reality. and Learning. Building. Exploring.">
 
 [About me](#-about-me) &nbsp; ✦ &nbsp; [Tech stack](#-tech-stack) &nbsp; ✦ &nbsp; [Projects](#-projects) &nbsp; ✦ &nbsp; [GitHub activity](#-github-activity)
 
@@ -10,18 +10,7 @@
 ## 🌸 About me
 
 Hi, I’m **Nehna Mehran**. I'm a curious soul with big dreams, a mind full of questions, and a constant urge to learn and explore. Still figuring life out, making mistakes, discovering new things and trying to become a better version of myself every day. A little ambitious, a little chaotic, and definitely a work in progress. ❤️
-```python
-nehna = {
-    "languages": [
-        "Python", "JavaScript"
-    ],
-    "interests": [
-        "Web development",
-        "AI", "UI design"
-    ],
-    "learning_by": "building"
-}
-```
+
 
 ## 🪴 Tech stack
 
